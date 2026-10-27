@@ -57,7 +57,7 @@ li:has(> a[href=""]) { display: none; }
 
 /* Header */
 .header { display: flex; gap: 1.5rem; align-items: center; padding-top: 3rem; padding-bottom: 1rem; }
-.avatar { width: 128px; height: 128px; border-radius: 50%; object-fit: cover; flex: none; background: var(--chip); }
+.avatar { width: 128px; height: 128px; border-radius: 50%; object-fit: cover; object-position: center top; flex: none; background: var(--chip); }
 h1 { margin: 0 0 .25rem; font-size: 2rem; line-height: 1.2; letter-spacing: -.01em; }
 .tagline { margin: 0; color: var(--fg); }
 .loc { margin: 0 0 .5rem; color: var(--muted); font-size: .95rem; }
